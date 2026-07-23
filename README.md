@@ -1,25 +1,26 @@
 # Token Usage Viewer
 
-A sleek, premium desktop GUI utility for tracking, filtering, and analyzing AI token consumption metrics in Codex sessions. This application scans your local Codex rollout logs, groups session usage by projects, and provides advanced aggregation tools (including time-range filters, custom roll-ups, and interactive search) in a glassmorphic dark mode design.
+A simple desktop GUI utility for tracking, filtering, and analyzing AI token consumption metrics across Codex sessions. This application scans your local Codex rollout logs, groups session usage by projects, and provides advanced aggregation tools (including time-range filters, custom roll-ups, and interactive search).
 
-![Design Style](icon/icon.png)
+<img src="docs/images/viewer.png" width="75%">
+
+<img src="docs/images/custom-rollup.png" width="75%">
 
 ---
 
 ## Key Features
 
 1. **Project-grouped Tree Table**: Displays sessions grouped by project names (derived from directory paths) showing detailed token breakdowns (**Input**, **Cached Input**, and **Output** tokens).
-2. **Dynamic Project Summation**: Every project node displays the combined sum of token usage metrics across all topics in that project.
-3. **Smart Pagination**: Showcases the top 5 most recent threads per project by default, with a clickable **"Show X more threads"** option to expand full thread history.
-4. **Time Range Filtering**: Focus on specific windows of work. Includes customizable start/end datetime pickers alongside quick-select presets:
+2. **Aggregation**: Every project shows the sum of all token metrics for all topics in the project. The table footer shows total token metrics across all topics in all projects.
+3. **Time Range Filtering**: Focus on specific windows of work. Includes customizable start/end datetime pickers alongside quick-select presets:
    - **Last Hour**
    - **24 Hours** (Last day)
    - **7 Days**
    - **30 Days**
    - **All Time** (Reset)
-5. **Interactive Title & Project Search**: Filters the active tree view in real-time, matching project folders or topic names, complete with an instant clear button.
-6. **Custom Roll-up Modal**: Enables selection of multiple arbitrary topics or entire projects (which implicitly selects all parent topics, including hidden ones) to calculate and sum metrics inside a detailed modal.
-7. **Native Settings Integration**: Contains a settings cog to adjust the Codex sessions folder location using a native operating system folder browser dialog. Automatically alerts users on startup to configure the directory if no sessions are found.
+4. **Interactive Title & Project Search**: Filters the active tree view in real-time, matching project folders or topic names, complete with an instant clear button.
+5. **Custom Roll-up Modal**: Enables selection of multiple arbitrary topics or entire projects (which implicitly selects all parent topics, including hidden ones) to calculate and sum metrics inside a detailed modal.
+6. **Native Settings Integration**: Contains a settings cog to adjust the Codex sessions folder location so it can be used for multiple Codex workspaces.
 
 ---
 
