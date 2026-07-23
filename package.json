@@ -1,0 +1,34 @@
+{
+  "name": "token-usage-viewer",
+  "version": "1.0.0",
+  "description": "Desktop GUI utility for viewing token usage in Codex sessions",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --windows"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.codex.token-usage-viewer",
+    "productName": "Codex Token Usage Viewer",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "icon": "icon/icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
