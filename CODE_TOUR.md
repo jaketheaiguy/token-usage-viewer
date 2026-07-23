@@ -1,4 +1,4 @@
-# Code Tour - Codex Token Usage Viewer
+# Code Tour - Token Usage Viewer
 
 This tour guides you through the codebase, highlighting key files and sections to make it easy for developers to understand the project structure and logic.
 

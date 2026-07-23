@@ -114,7 +114,7 @@ function parseRolloutFile(filePath) {
               break;
             }
           }
-        } catch (e) {}
+        } catch (e) { }
       }
     }
 
@@ -180,7 +180,7 @@ ipcMain.handle('scan-sessions', async (event, sessionsPath) => {
           if (tid && tname) {
             threadTitles[tid] = tname;
           }
-        } catch (e) {}
+        } catch (e) { }
       }
     }
 
@@ -204,13 +204,13 @@ ipcMain.handle('scan-sessions', async (event, sessionsPath) => {
     for (const filePath of filePaths) {
       try {
         const stat = fs.statSync(filePath);
-        
+
         // Extract session ID from rollout file name:
         // rollout-YYYY-MM-DDTHH-MM-SS-<uuid>.jsonl
         const filename = path.basename(filePath);
         const uuidMatch = filename.match(/rollout-\d{4}-\d{2}-\d{2}T\d{2}-\d{2}-\d{2}-([a-fA-F0-9\-]+)\.jsonl/);
         const uuid = uuidMatch ? uuidMatch[1] : filename.replace('rollout-', '').replace('.jsonl', '');
-        
+
         let parsedData = null;
         const cachedEntry = cache[filePath];
 
@@ -233,7 +233,7 @@ ipcMain.handle('scan-sessions', async (event, sessionsPath) => {
           };
 
           const title = threadTitles[uuid] || `Thread ${uuid.slice(0, 8)}`;
-          
+
           sessions.push({
             id: uuid,
             title,

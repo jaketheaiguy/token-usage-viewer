@@ -15,7 +15,7 @@
   },
   "build": {
     "appId": "com.codex.token-usage-viewer",
-    "productName": "Codex Token Usage Viewer",
+    "productName": "Token Usage Viewer",
     "directories": {
       "output": "dist"
     },

@@ -1,4 +1,4 @@
-# Codex Token Usage Viewer
+# Token Usage Viewer
 
 A sleek, premium desktop GUI utility for tracking, filtering, and analyzing AI token consumption metrics in Codex sessions. This application scans your local Codex rollout logs, groups session usage by projects, and provides advanced aggregation tools (including time-range filters, custom roll-ups, and interactive search) in a glassmorphic dark mode design.
 

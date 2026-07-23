@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Codex Token Usage Viewer</title>
+  <title>Token Usage Viewer</title>
   <link rel="stylesheet" href="index.css">
   <!-- Google Fonts for premium Outfit typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
   <div class="app-container">
@@ -19,20 +21,25 @@
         <h1>Codex Token Viewer</h1>
         <p class="subtitle">Track and analyze your Codex AI session token metrics</p>
       </div>
-      
+
       <!-- Action Bar -->
       <div class="header-actions">
         <!-- Roll-Up Button -->
         <button id="btn-rollup" class="btn btn-secondary">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+          </svg>
           Custom Roll-Up
         </button>
-        
+
         <!-- Settings Gear Icon -->
         <button id="btn-settings" class="btn-icon" title="Settings">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="3"/>
-            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3" />
+            <path
+              d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
           </svg>
         </button>
       </div>
@@ -42,11 +49,15 @@
     <section class="controls-panel">
       <!-- Search Box -->
       <div class="search-container">
-        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
         <input type="text" id="search-input" placeholder="Search project names or topic titles...">
         <button id="btn-clear-search" class="clear-btn hidden" title="Clear search">✕</button>
       </div>
-      
+
       <!-- Date Filter Controls -->
       <div class="date-filter-container">
         <div class="preset-buttons">
@@ -56,7 +67,7 @@
           <button class="btn-preset" data-range="7d">7 Days</button>
           <button class="btn-preset" data-range="30d">30 Days</button>
         </div>
-        
+
         <div class="custom-range">
           <label>Range:</label>
           <input type="datetime-local" id="start-date" title="Start date and time">
@@ -100,7 +111,8 @@
       <div id="empty-state" class="empty-state hidden">
         <div class="empty-icon">📂</div>
         <h2>No Sessions Found</h2>
-        <p id="empty-message">Could not find any Codex sessions in the specified folder. Make sure the sessions directory is correct.</p>
+        <p id="empty-message">Could not find any Codex sessions in the specified folder. Make sure the sessions
+          directory is correct.</p>
         <button id="btn-locate-folder" class="btn btn-primary btn-large">Locate Sessions Folder</button>
       </div>
     </main>
@@ -120,7 +132,8 @@
             <input type="text" id="input-sessions-path" placeholder="e.g. C:\Users\Username\.codex\sessions">
             <button id="btn-browse-folder" class="btn btn-secondary">Browse...</button>
           </div>
-          <small class="form-help">Choose the 'sessions' folder containing 'rollout-' subdirectories (e.g. 2026).</small>
+          <small class="form-help">Choose the 'sessions' folder containing 'rollout-' subdirectories (e.g.
+            2026).</small>
         </div>
       </div>
       <div class="modal-footer">
@@ -160,7 +173,7 @@
             <span class="metric-value" id="rollup-total">0</span>
           </div>
         </div>
-        
+
         <div class="rollup-details">
           <h3>Selected Topics Breakdown</h3>
           <div class="details-list" id="rollup-breakdown-list">
@@ -185,4 +198,5 @@
 
   <script src="renderer.js"></script>
 </body>
+
 </html>

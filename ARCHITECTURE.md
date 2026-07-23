@@ -1,6 +1,6 @@
-# Architecture - Codex Token Usage Viewer
+# Architecture - Token Usage Viewer
 
-This document explains the technical design, directory scanning optimizations, and runtime data flow of the **Codex Token Usage Viewer** application.
+This document explains the technical design, directory scanning optimizations, and runtime data flow of the **Token Usage Viewer** application.
 
 ---
 
