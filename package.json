@@ -2,10 +2,13 @@
   "name": "token-usage-viewer",
   "version": "1.0.0",
   "description": "Desktop GUI utility for viewing token usage in Codex sessions",
+  "homepage": "https://github.com/jaketheaiguy/token-usage-viewer",
+  "author": "Jake <jake@example.com>",
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",
-    "build": "electron-builder --windows"
+    "build:win": "electron-builder --win",
+    "build:linux": "electron-builder --linux"
   },
   "author": "",
   "license": "MIT",
@@ -29,6 +32,13 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true
+    },
+    "linux": {
+      "maintainer": "Jake <jake@example.com>",
+      "target": [
+        "AppImage",
+        "deb"
+      ]
     }
   }
 }
